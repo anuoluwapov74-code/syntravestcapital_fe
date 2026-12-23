@@ -5,12 +5,12 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — SyntraVestCapitals",
+  title: "Privacy Policy",
   description: "Read the SyntraVestCapitals Privacy Policy to understand how we collect, use, and protect your personal data when you use our copy trading platform.",
   alternates: { canonical: "https://syntravestscapital.com/privacy-policy" },
   robots: { index: true, follow: false },
   openGraph: {
-    title: "Privacy Policy — SyntraVestCapitals",
+    title: "SyntraVestCapitals | Privacy Policy",
     description: "How SyntraVestCapitals collects, uses, and protects your personal data.",
     url: "https://syntravestscapital.com/privacy-policy",
   },

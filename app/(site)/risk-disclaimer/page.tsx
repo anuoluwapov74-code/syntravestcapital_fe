@@ -5,12 +5,12 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Risk Disclaimer — SyntraVestCapitals",
+  title: "Risk Disclaimer",
   description: "Important risk information for SyntraVestCapitals users. Copy trading and derivatives involve substantial risk of loss. Read this disclaimer before using SyntraVestCapitals.",
   alternates: { canonical: "https://syntravestscapital.com/risk-disclaimer" },
   robots: { index: true, follow: false },
   openGraph: {
-    title: "Risk Disclaimer — SyntraVestCapitals",
+    title: "SyntraVestCapitals | Risk Disclaimer",
     description: "Important risk information for SyntraVestCapitals copy trading users.",
     url: "https://syntravestscapital.com/risk-disclaimer",
   },

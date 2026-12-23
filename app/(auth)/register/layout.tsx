@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://syntravestscapital.com/register" },
   robots: { index: true, follow: false },
   openGraph: {
-    title: "Create a SyntraVestCapitals Account",
+    title: "SyntraVestCapitals | Create Account",
     description: "Join SyntraVestCapitals and start copy trading from expert traders — zero commission.",
     url: "https://syntravestscapital.com/register",
   },

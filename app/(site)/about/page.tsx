@@ -6,11 +6,11 @@ import PagePreloader from "@/components/PagePreloader";
 import Image from "next/image";
 
 export const metadata: Metadata = {
-  title: "About SyntraVestCapitals",
+  title: "About Us",
   description: "Learn about SyntraVestCapitals — our mission to democratise copy trading for futures, options, and contracts. Meet the team building precision, transparency, and zero-commission trading.",
   alternates: { canonical: "https://syntravestscapital.com/about" },
   openGraph: {
-    title: "About SyntraVestCapitals",
+    title: "SyntraVestCapitals | About Us",
     description: "Our mission to democratise copy trading. Meet the team behind SyntraVestCapitals.",
     url: "https://syntravestscapital.com/about",
   },

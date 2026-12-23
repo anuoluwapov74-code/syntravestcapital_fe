@@ -5,12 +5,12 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Cookies Policy — SyntraVestCapitals",
+  title: "Cookies Policy",
   description: "Learn how SyntraVestCapitals uses cookies and similar technologies to improve your experience on our copy trading platform.",
   alternates: { canonical: "https://syntravestscapital.com/cookies-policy" },
   robots: { index: true, follow: false },
   openGraph: {
-    title: "Cookies Policy — SyntraVestCapitals",
+    title: "SyntraVestCapitals | Cookies Policy",
     description: "How SyntraVestCapitals uses cookies on our copy trading platform.",
     url: "https://syntravestscapital.com/cookies-policy",
   },

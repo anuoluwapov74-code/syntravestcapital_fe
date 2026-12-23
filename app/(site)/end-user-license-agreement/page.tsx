@@ -5,12 +5,12 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "End User License Agreement — SyntraVestCapitals",
+  title: "End User License Agreement",
   description: "Read the SyntraVestCapitals EULA governing your licence to use the SyntraVestCapitals copy trading application, including permitted uses and restrictions.",
   alternates: { canonical: "https://syntravestscapital.com/end-user-license-agreement" },
   robots: { index: true, follow: false },
   openGraph: {
-    title: "End User License Agreement — SyntraVestCapitals",
+    title: "SyntraVestCapitals | End User License Agreement",
     description: "The EULA governing your licence to use the SyntraVestCapitals application.",
     url: "https://syntravestscapital.com/end-user-license-agreement",
   },

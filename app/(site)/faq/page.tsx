@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   description: "Find answers to common questions about digital options trading, deposits, withdrawals, account verification, and more on SyntraVestCapitals.",
   alternates: { canonical: "https://syntravestscapital.com/faq" },
   openGraph: {
-    title: "SyntraVestCapitals FAQ",
+    title: "SyntraVestCapitals | FAQ — Frequently Asked Questions",
     description: "Answers to the most frequently asked questions about trading, accounts, and verification on SyntraVestCapitals.",
     url: "https://syntravestscapital.com/faq",
   },

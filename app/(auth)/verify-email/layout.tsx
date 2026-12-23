@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://syntravestscapital.com/verify-email" },
   robots: { index: false, follow: false },
   openGraph: {
-    title: "Verify Your SyntraVestCapitals Email",
+    title: "SyntraVestCapitals | Verify Email",
     description: "Activate your SyntraVestCapitals account by verifying your email address.",
     url: "https://syntravestscapital.com/verify-email",
   },

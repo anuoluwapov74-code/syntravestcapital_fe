@@ -5,11 +5,11 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Broker Integrations — SyntraVestCapitals",
+  title: "Broker Integrations",
   description: "SyntraVestCapitals integrates with E-Trade, Webull, TD Ameritrade, Interactive Brokers, Schwab, and more. Connect your existing broker account and start copy trading instantly.",
   alternates: { canonical: "https://syntravestscapital.com/broker" },
   openGraph: {
-    title: "Broker Integrations — SyntraVestCapitals",
+    title: "SyntraVestCapitals | Broker Integrations",
     description: "Connect E-Trade, Webull, Schwab, and more to start copy trading on SyntraVestCapitals.",
     url: "https://syntravestscapital.com/broker",
   },

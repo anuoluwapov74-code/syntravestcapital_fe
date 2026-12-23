@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://syntravestscapital.com/forgot-password" },
   robots: { index: false, follow: false },
   openGraph: {
-    title: "Reset Your SyntraVestCapitals Password",
+    title: "SyntraVestCapitals | Forgot Password",
     description: "Regain access to your SyntraVestCapitals copy trading account.",
     url: "https://syntravestscapital.com/forgot-password",
   },

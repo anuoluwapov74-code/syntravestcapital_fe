@@ -6,11 +6,11 @@ import PagePreloader from "@/components/PagePreloader";
 import FAQMajor from "@/components/site/FAQMajor";
 
 export const metadata: Metadata = {
-  title: "User Guide — Getting Started with SyntraVestCapitals",
+  title: "User Guide — Getting Started",
   description: "Learn how to use SyntraVestCapitals: create your account, verify your identity, fund your wallet, choose a Leader Trader, and start copy trading in minutes.",
   alternates: { canonical: "https://syntravestscapital.com/user-guide" },
   openGraph: {
-    title: "SyntraVestCapitals User Guide",
+    title: "SyntraVestCapitals | User Guide — Getting Started",
     description: "Step-by-step guide to getting started with copy trading on SyntraVestCapitals.",
     url: "https://syntravestscapital.com/user-guide",
   },

@@ -5,11 +5,11 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Leader Trader Guide — SyntraVestCapitals",
+  title: "Leader Trader Guide",
   description: "Everything you need to know about becoming a top Leader Trader on SyntraVestCapitals. Set your strategy, manage copiers, and maximise your earnings as a SyntraVestCapitals expert.",
   alternates: { canonical: "https://syntravestscapital.com/leader-guide" },
   openGraph: {
-    title: "SyntraVestCapitals Leader Trader Guide",
+    title: "SyntraVestCapitals | Leader Trader Guide",
     description: "How to become a top Leader Trader and earn on SyntraVestCapitals.",
     url: "https://syntravestscapital.com/leader-guide",
   },

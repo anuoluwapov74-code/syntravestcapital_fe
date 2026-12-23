@@ -5,11 +5,11 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Affiliate Guide — How to Earn with SyntraVestCapitals",
+  title: "Affiliate Guide — How to Earn",
   description: "Step-by-step guide to earning commissions as a SyntraVestCapitals affiliate. Learn how to share your referral link, track conversions, and maximise your affiliate income.",
   alternates: { canonical: "https://syntravestscapital.com/affiliate-guide" },
   openGraph: {
-    title: "SyntraVestCapitals Affiliate Guide",
+    title: "SyntraVestCapitals | Affiliate Guide — How to Earn",
     description: "How to earn commissions as a SyntraVestCapitals affiliate — step-by-step.",
     url: "https://syntravestscapital.com/affiliate-guide",
   },

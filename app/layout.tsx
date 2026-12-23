@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://syntravestscapital.com"),
   title: {
     default: "SyntraVestCapitals — Copy Futures, Options & Contracts with Precision",
-    template: "%s | SyntraVestCapitals",
+    template: "SyntraVestCapitals | %s",
   },
   description:
     "SyntraVestCapitals is the premier copy trading platform for futures, options, and contracts. Mirror real-time trades from top-performing experts with AutoGuard™ risk management, AI signals, and zero commission.",

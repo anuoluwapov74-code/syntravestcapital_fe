@@ -5,12 +5,12 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Conflict of Interest Policy — SyntraVestCapitals",
+  title: "Conflict of Interest Policy",
   description: "SyntraVestCapitals's conflict of interest policy outlines how we identify and manage conflicts to protect our users and maintain platform integrity.",
   alternates: { canonical: "https://syntravestscapital.com/conflict-of-interest" },
   robots: { index: true, follow: false },
   openGraph: {
-    title: "Conflict of Interest Policy — SyntraVestCapitals",
+    title: "SyntraVestCapitals | Conflict of Interest Policy",
     description: "How SyntraVestCapitals identifies and manages conflicts of interest.",
     url: "https://syntravestscapital.com/conflict-of-interest",
   },

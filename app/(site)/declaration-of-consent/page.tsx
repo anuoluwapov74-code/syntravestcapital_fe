@@ -5,12 +5,12 @@ import Link from "next/link";
 import PagePreloader from "@/components/PagePreloader";
 
 export const metadata: Metadata = {
-  title: "Declaration of Consent — SyntraVestCapitals",
+  title: "Declaration of Consent",
   description: "SyntraVestCapitals's declaration of consent document covering data processing, marketing communications, and user rights under applicable privacy regulations.",
   alternates: { canonical: "https://syntravestscapital.com/declaration-of-consent" },
   robots: { index: true, follow: false },
   openGraph: {
-    title: "Declaration of Consent — SyntraVestCapitals",
+    title: "SyntraVestCapitals | Declaration of Consent",
     description: "SyntraVestCapitals consent document for data processing and user rights.",
     url: "https://syntravestscapital.com/declaration-of-consent",
   },
