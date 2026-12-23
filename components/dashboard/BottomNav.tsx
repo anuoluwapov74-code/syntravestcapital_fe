@@ -21,6 +21,7 @@ export default function BottomNav() {
 
   return (
     <nav
+      data-bottom-nav
       className="lg:hidden fixed bottom-0 left-0 right-0 z-30 backdrop-blur-2xl"
       style={{
         background: isDark ? "rgba(11,26,18,0.85)" : "rgba(255,255,255,0.65)",
